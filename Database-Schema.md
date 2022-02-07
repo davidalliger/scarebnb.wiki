@@ -1,4 +1,58 @@
 # Database Schema
-
 ## Users
-
+| name | data type | constraints |
+|------|-----------|-------------|
+| id | int | primary key, not null |
+| username | varchar | unique, not null |
+| email | varchar | unique, not null |
+| hashedPassword | varchar | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+## Haunts
+| name | data type | constraints |
+|------|-----------|-------------|
+| id | int | primary key, not null |
+| userId | int | foreign key, not null |
+| name | varchar | not null |
+| address | varchar | not null |
+| city | varchar | not null |
+| state | varchar | not null |
+| country | varchar | not null |
+| latitude | decimal | not null |
+| longitude | decimal | not null |
+| price | decimal | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+* userId references table Users
+## Reviews
+| name | data type | constraints |
+|------|-----------|-------------|
+| id | int | primary key, not null |
+| userId | int | foreign key, not null |
+| hauntId | int | foreign key, not null |
+| review | text | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+* userId references table Users
+* hauntId references table Haunts
+## Spookings
+| name | data type | constraints |
+|------|-----------|-------------|
+| id | int | primary key, not null |
+| userId | int | foreign key, not null |
+| hauntId | int | foreign key, not null |
+| startDate | datetime | not null
+| endDate | datetime | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+* userId references table Users
+* hauntId references table Haunts
+## Images
+| name | data type | constraints |
+|------|-----------|-------------|
+| id | int | primary key, not null |
+| hauntId | int | foreign key, not null |
+| url | int | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+* hauntId references table Haunts
