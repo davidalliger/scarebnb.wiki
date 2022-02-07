@@ -28,17 +28,6 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * userId references table Users
-## Reviews
-| name | data type | constraints |
-|------|-----------|-------------|
-| id | int | primary key, not null |
-| userId | int | foreign key, not null |
-| hauntId | int | foreign key, not null |
-| review | text | not null |
-| createdAt | timestamp | not null |
-| updatedAt | timestamp | not null |
-* userId references table Users
-* hauntId references table Haunts
 ## Spookings
 | name | data type | constraints |
 |------|-----------|-------------|
@@ -48,6 +37,17 @@
 | startDate | datetime | not null
 | endDate | datetime | not null |
 | ghosts | int | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+* userId references table Users
+* hauntId references table Haunts
+## Reviews
+| name | data type | constraints |
+|------|-----------|-------------|
+| id | int | primary key, not null |
+| userId | int | foreign key, not null |
+| hauntId | int | foreign key, not null |
+| review | text | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * userId references table Users
