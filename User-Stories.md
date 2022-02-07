@@ -20,3 +20,13 @@
 #### Acceptance Criteria:
 * In the navigation bar, there will be a user icon that, when clicked, will reveal a dropdown menu.
 * The menu will contain an option to log out which, when clicked, will log me out.
+## Haunts
+### 1. Post a haunt
+* As a registered and logged-in user, I want to be able to post a haunt, so that I can advertise my property to prospective guests.
+#### Acceptance Criteria:
+* In the navigation bar, there will be a link that says "Share your Haunt." There will be an identical option in the user dropdown menu.
+* When clicked, I will be directed to a form with fields for name, description, address, images, and nightly rate.
+* At the bottom of the form, there will be a button to cancel and a button to submit.
+* If I click the cancel button, I will return to the page I was previously viewing.
+* If I submit valid information, my haunt listing will be created, and I will be directed to the new haunt's detail page.
+* If I submit invalid information, I will receive one or more error messages informing me why the information was invalid. The form will be prepopulated with any valid values I have provided.
