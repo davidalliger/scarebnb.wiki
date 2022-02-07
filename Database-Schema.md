@@ -1,4 +1,7 @@
 # Database Schema
+
+[View on dbdiagram.io](https://dbdiagram.io/d/6200391585022f4ee5488a5b)
+
 ## Users
 | name | data type | constraints |
 |------|-----------|-------------|
