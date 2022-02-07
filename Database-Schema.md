@@ -23,7 +23,7 @@
 | country | varchar | not null |
 | latitude | decimal | not null |
 | longitude | decimal | not null |
-| price | decimal | not null |
+| rate | decimal | not null |
 | description | text | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
