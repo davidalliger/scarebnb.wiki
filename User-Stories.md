@@ -30,3 +30,7 @@
 * If I click the cancel button, I will return to the page I was previously viewing.
 * If I submit valid information, my haunt listing will be created, and I will be directed to the new haunt's detail page.
 * If I submit invalid information, I will receive one or more error messages informing me why the information was invalid. The form will be prepopulated with any valid values I have provided.
+### 2. View a haunt
+* As a user, I want to be able to view a haunt's details, so I can learn more about it before I decide to book it.
+#### Acceptance criteria:
+* When I click on a haunt's image, I will be brought to that haunt's detail page
