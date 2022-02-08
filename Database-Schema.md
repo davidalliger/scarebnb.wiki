@@ -56,8 +56,8 @@
 | name | data type | constraints |
 |------|-----------|-------------|
 | id | int | primary key, not null |
-| userId | int | foreign key |
-| hauntId | int | foreign key |
+| userId | int | foreign key, not null |
+| hauntId | int | foreign key, not null |
 | url | text | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
