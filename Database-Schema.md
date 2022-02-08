@@ -6,8 +6,8 @@
 | name | data type | constraints |
 |------|-----------|-------------|
 | id | int | primary key, not null |
-| username | varchar | unique, not null |
-| email | varchar | unique, not null |
+| username | varchar | unique, not null, 30 characters or less |
+| email | varchar | unique, not null, 256 characters or less |
 | hashedPassword | varchar | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
@@ -16,14 +16,14 @@
 |------|-----------|-------------|
 | id | int | primary key, not null |
 | userId | int | foreign key, not null |
-| name | varchar | not null |
-| address | varchar | not null |
-| city | varchar | not null |
-| state | varchar | not null |
-| country | varchar | not null |
-| latitude | decimal | not null |
-| longitude | decimal | not null |
-| rate | decimal | not null |
+| name | varchar | not null, 100 characters or less |
+| address | varchar | not null, 100 characters or less |
+| city | varchar | not null, 100 characters or less |
+| state | varchar | not null, 100 characters or less |
+| country | varchar | not null, 100 characters or less |
+| latitude | decimal | not null, up to 10 total digits, up to 8 digits after a decimal |
+| longitude | decimal | not null, up to 11 total digits, up to 8 digits after a decimal |
+| rate | decimal | not null up to 10 total digits, up to 2 digits after a decimal|
 | description | text | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
