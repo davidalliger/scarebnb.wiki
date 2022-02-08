@@ -11,7 +11,7 @@
 | hashedPassword | varchar | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
-## Spaces
+## Haunts
 | name | data type | constraints |
 |------|-----------|-------------|
 | id | int | primary key, not null |
@@ -28,19 +28,19 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * userId references table Users
-## Hauntings
+## Spookings
 | name | data type | constraints |
 |------|-----------|-------------|
 | id | int | primary key, not null |
 | userId | int | foreign key, not null |
-| spaceId | int | foreign key, not null |
+| hauntId | int | foreign key, not null |
 | startDate | datetime | not null
 | endDate | datetime | not null |
-| ghosts | int | not null |
+| polterguests | int | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * userId references table Users
-* spaceId references table Spaces
+* hauntId references table Spaces
 ## Reviews
 | name | data type | constraints |
 |------|-----------|-------------|
