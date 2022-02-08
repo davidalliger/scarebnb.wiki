@@ -33,14 +33,14 @@
 |------|-----------|-------------|
 | id | int | primary key, not null |
 | userId | int | foreign key, not null |
-| hauntId | int | foreign key, not null |
+| spaceId | int | foreign key, not null |
 | startDate | datetime | not null
 | endDate | datetime | not null |
 | ghosts | int | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * userId references table Users
-* hauntId references table Haunts
+* spaceId references table Spaces
 ## Reviews
 | name | data type | constraints |
 |------|-----------|-------------|
