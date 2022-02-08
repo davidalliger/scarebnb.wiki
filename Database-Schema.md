@@ -11,7 +11,7 @@
 | hashedPassword | varchar | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
-## Haunts
+## Spaces
 | name | data type | constraints |
 |------|-----------|-------------|
 | id | int | primary key, not null |
@@ -28,7 +28,7 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * userId references table Users
-## Spookings
+## Hauntings
 | name | data type | constraints |
 |------|-----------|-------------|
 | id | int | primary key, not null |
