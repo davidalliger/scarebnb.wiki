@@ -19,7 +19,7 @@
 | name | varchar | not null, 100 characters or less |
 | address | varchar | not null, 100 characters or less |
 | city | varchar | not null, 100 characters or less |
-| state | varchar | not null, 100 characters or less |
+| state | varchar | 100 characters or less |
 | country | varchar | not null, 100 characters or less |
 | latitude | decimal | not null, up to 10 total digits, up to 8 digits after a decimal |
 | longitude | decimal | not null, up to 11 total digits, up to 8 digits after a decimal |
